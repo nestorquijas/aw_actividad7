@@ -1,0 +1,43 @@
+.logo{
+    height: 45px;
+    width: auto;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.hero img {
+    max-width: fit-content;
+}
+
+.hero h2, p{
+    color: black;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 0;
+}
+
+.social-icons i {
+    font-size: 24px;
+    margin: 0 10px;
+    color: white;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: #ff9800;
+}
